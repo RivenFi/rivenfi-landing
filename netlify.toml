@@ -1,5 +1,5 @@
 [build]
-  command = "pnpm install --frozen-lockfile=false && pnpm build --no-turbo"
+  command = "pnpm install --frozen-lockfile=false && pnpm approve-builds && pnpm build"
   publish = ".next"
 
 [build.environment]
